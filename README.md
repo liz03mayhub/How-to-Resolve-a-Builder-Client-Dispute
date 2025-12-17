@@ -193,3 +193,9 @@ Good working relationships are built on clarity, communication, and mutual respe
 Disputes between builders and clients don’t have to derail a project. With clear communication, early intervention, and an understanding of builder dispute resolution options in NSW, most conflicts can be resolved well before they escalate into formal complaints or litigation.
 
 If you’re currently facing a dispute or want help understanding your options, guidance from a qualified dispute resolution specialist can make the process smoother and less stressful.
+
+Builders Dispute Resolution Network (BDRN)
+
+Tel. 0412 921 716
+
+Email. admin@bdrn.com.au
